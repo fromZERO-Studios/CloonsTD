@@ -1,5 +1,3 @@
-using System;
-using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
@@ -7,9 +5,30 @@ using UnityEngine.SceneManagement;
 namespace CloonsTD {
     public class UIMainMenu : MonoBehaviour {
         [SerializeField] private AudioMixer _audioMixer;
+        [SerializeField] private SaveData _saveData;
         
         public void PlayGame() {
+            _saveData.ResetData();
+            
+            _saveData.OnLevelStart?.Invoke(1);
+            
             SceneManager.LoadScene("Level1");
+        }
+
+        public void LoadGame() {
+            var saveSystem = SaveSystem.Instance;
+
+            if (saveSystem == null) {
+                Debug.LogError("There is not SaveSystem in the scene.");
+                return;
+            }
+
+            if (!saveSystem.LoadGame()) {
+                Debug.Log("No save found.");
+                return;
+            }
+            
+            SceneManager.LoadScene($"Level{_saveData.currentData.level}");
         }
 
         public void OpenOptions() {
@@ -17,10 +36,10 @@ namespace CloonsTD {
         }
 
         public void QuitGame() {
+            Debug.Log("Exit Game");
             Application.Quit();
         }
         
         // TODO: AudioMixer
-        // TODO: Reset counts of scores, etc.
     }   
 }
