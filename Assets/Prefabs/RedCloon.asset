@@ -17,5 +17,5 @@ MonoBehaviour:
   scale: {x: 2, y: 2, z: 1}
   maxHealth: 1
   speed: 1
-  cashReward: 1
+  cashReward: 10
   childrenOnPop: []
