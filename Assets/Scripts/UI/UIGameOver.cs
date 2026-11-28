@@ -64,6 +64,7 @@ namespace CloonsTD{
         }
         
         public void QuitGame() {
+            Debug.Log("Exit Game");
             Application.Quit();
         }
     }

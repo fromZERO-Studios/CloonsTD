@@ -1,4 +1,3 @@
-using System;
 using UnityEngine;
 using UnityEngine.Audio;
 using UnityEngine.SceneManagement;
@@ -9,13 +8,27 @@ namespace CloonsTD {
         [SerializeField] private SaveData _saveData;
         
         public void PlayGame() {
-            // Reiniciamos los datos por si venimos de una partida anterior
             _saveData.ResetData();
             
-            // Lanzamos el evento directamente desde el ScriptableObject
             _saveData.OnLevelStart?.Invoke(1);
             
             SceneManager.LoadScene("Level1");
+        }
+
+        public void LoadGame() {
+            var saveSystem = SaveSystem.Instance;
+
+            if (saveSystem == null) {
+                Debug.LogError("There is not SaveSystem in the scene.");
+                return;
+            }
+
+            if (!saveSystem.LoadGame()) {
+                Debug.Log("No save found.");
+                return;
+            }
+            
+            SceneManager.LoadScene($"Level{_saveData.currentData.level}");
         }
 
         public void OpenOptions() {
@@ -23,6 +36,7 @@ namespace CloonsTD {
         }
 
         public void QuitGame() {
+            Debug.Log("Exit Game");
             Application.Quit();
         }
         
