@@ -18,8 +18,7 @@ namespace CloonsTD {
             get { return _hp; }
             private set {
                 _hp = Mathf.Clamp(value, 0, _levelData.startingHP);
-                HP = _hp;
-                OnHPChanged.Invoke(HP);
+                OnHPChanged.Invoke(_hp);
             }
         }
 
