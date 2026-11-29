@@ -57,12 +57,11 @@ namespace CloonsTD {
             rb.MovePosition(nextPos);
             distanceTraveled += Vector2.Distance(currentPos, nextPos);
 
-
             if (Vector2.Distance(nextPos, targetPos) <= 0.01f) {
                 index++;
 
                 if (index >= CloonManager.main.checkpoints.Length) {
-
+                    GameManager.main.TakeDamage(data.maxHealth);
                     Release();
                     return;
                 }
