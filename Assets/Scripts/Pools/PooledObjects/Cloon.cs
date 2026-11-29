@@ -87,7 +87,7 @@ namespace CloonsTD {
         void Pop(int spilloverDamage) {
             isDead = true;
 
-            // EconomyManager.AddCash(data.cashReward);
+            EconomyManager.AddCash(data.cashReward);
 
             if (data.childrenOnPop != null) {
                 for (int i = 0; i < data.childrenOnPop.Length; i++) {
