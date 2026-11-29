@@ -1721,6 +1721,7 @@ GameObject:
   - component: {fileID: 6111205794518052396}
   - component: {fileID: 2983988434934063551}
   - component: {fileID: 6347075161002114523}
+  - component: {fileID: 5564507547562027105}
   m_Layer: 5
   m_Name: HUDController
   m_TagString: Untagged
@@ -1791,6 +1792,19 @@ MonoBehaviour:
   _saveData: {fileID: 11400000, guid: 3a6c2d290400cae4f8a4e06db447007e, type: 2}
   _levelText: {fileID: 7291511749550057934}
   _roundText: {fileID: 7863355716593776938}
+--- !u!114 &5564507547562027105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674271841010044848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba0a411ab6f53c146be345f89dc82020, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIHealthDisplay
+  _healthText: {fileID: 2351413165109237589}
 --- !u!1 &7792485571498840976
 GameObject:
   m_ObjectHideFlags: 0
