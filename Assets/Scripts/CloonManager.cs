@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.VFX;
 
 namespace CloonsTD {
 
@@ -7,7 +8,8 @@ namespace CloonsTD {
         public Transform[] checkpoints;
 
         [Header("Prueba rápida")]
-        public CloonData testCloonData; 
+        public CloonData testCloonData;
+        [SerializeField] private SFXPlayer sfxPlayer;
 
         private void Awake() {
             main = this;
@@ -26,7 +28,7 @@ namespace CloonsTD {
         public void SpawnCloon(CloonData cloonData) {
             Vector3 spawnPos = checkpoints.Length > 0 ? checkpoints[0].position : Vector3.zero;
             Cloon cloon = PoolManager.Spawn(cloonData.prefab, spawnPos, Quaternion.identity);
-            cloon.Initialize(cloonData);
+            cloon.Initialize(cloonData, sfxPlayer);
         }
     }
 }
