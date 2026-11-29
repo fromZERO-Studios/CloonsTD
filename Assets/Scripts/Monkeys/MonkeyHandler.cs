@@ -30,6 +30,8 @@ namespace CloonsTD {
         public bool CanUpgrade => _upgradeLevel < _data.upgrades.Length;
         public MonkeyUpgrade? NextUpgrade => CanUpgrade ? _data.upgrades[_upgradeLevel] : null;
 
+        public UIUpgradePanel _uiUpgradePanel;
+
 
         private void LookAt2D(Transform target) {
             // print("LookAt2D: " + target.name);
@@ -84,6 +86,23 @@ namespace CloonsTD {
             _bloonCollider.radius = _data.range;
             _spriteRenderer = GetComponent<SpriteRenderer>();
             _animator = GetComponent<Animator>();
+
+            // since monkeys get dynamically instanciated, we can't just assign the UIUpgradePanel in the inspector. 
+            // find the ui in the scene. (this is safe! it doesn't make sense for a scene to have more than one UIUpgradePanel)
+            _uiUpgradePanel = FindAnyObjectByType<UIUpgradePanel>();
+            Assert.IsNotNull(_uiUpgradePanel, "UIUpgradePanel not found in the scene!");
+        }
+
+        private void OnEnable() {
+            if (_uiUpgradePanel != null) {
+                _uiUpgradePanel.OnUpgradeClicked += Upgrade;
+            }
+        }
+
+        private void OnDisable() {
+            if (_uiUpgradePanel != null) {
+                _uiUpgradePanel.OnUpgradeClicked -= Upgrade;
+            }
         }
 
         [ContextMenu("Upgrade")]

@@ -10,8 +10,7 @@ namespace CloonsTD {
         [SerializeField] private TextMeshProUGUI _towerNameText;
         [SerializeField] private Button _upgradeButton;
         [SerializeField] private TextMeshProUGUI _upgradeButtonText;
-        
-        // Alexandru suscríbete a este evento para hacer la Upgrade
+
         public event Action OnUpgradeClicked;
 
         private void Awake() {
@@ -19,7 +18,7 @@ namespace CloonsTD {
             Assert.IsNotNull(_towerNameText, "_towerNameText is not assigned in the UIUpgradePanel");
             Assert.IsNotNull(_upgradeButton, "_upgradeButton is not assigned in the UIUpgradePanel");
             Assert.IsNotNull(_upgradeButtonText, "_upgradeButtonText is not assigned in the UIUpgradePanel");
-            
+
             _panel.SetActive(false);
         }
 
@@ -54,6 +53,6 @@ namespace CloonsTD {
         private void TestHide() {
             Hide();
         }
-    }    
+    }
 }
 
