@@ -2,14 +2,15 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Assertions;
 using UnityEngine.Video;
 
 namespace CloonsTD {
     [RequireComponent(typeof(CircleCollider2D))]
-
     [RequireComponent(typeof(SpriteRenderer))]
+    [RequireComponent(typeof(Animator))]
     public class MonkeyHandler : MonoBehaviour {
-
+        private static readonly int ANIMATOR_UPGRADE_LEVEL = Animator.StringToHash("UpgradeLevel");
         private const string TARGET_TAG = "Cloon";
 
         private readonly List<Transform> inRange = new();
@@ -19,6 +20,7 @@ namespace CloonsTD {
         private MonkeyData _data;
 
         private SpriteRenderer _spriteRenderer;
+        private Animator _animator;
 
         private MonkeyStats _stats;
         private int _upgradeLevel;
@@ -39,12 +41,21 @@ namespace CloonsTD {
 
         IEnumerator Shoot() {
             while (true) {
-                if (_target != null) FireVolley();
+                if (_target != null) StartThrow();
                 yield return new WaitForSeconds(1f / _stats.fireRate);
             }
         }
 
-        private void FireVolley() {
+        private void StartThrow() {
+            var stateInfo = _animator.GetCurrentAnimatorClipInfo(0)[0];
+            _animator.speed = _stats.fireRate * stateInfo.clip.length;
+            _animator.Play(_animator.GetCurrentAnimatorStateInfo(0).fullPathHash, 0, 0f); // reset animation to start
+        }
+
+        // called by the animation event (same name) when the projectile is released.
+        private void ReleaseVolley() {
+            if (_target == null) return;
+
             var count = _data.projectilesPerShot;
             var isFullCircle = _data.spreadAngle >= 360f;
             // A full circle has no edges, so divide by count to avoid stacking the first and last shot.
@@ -72,6 +83,7 @@ namespace CloonsTD {
             _bloonCollider = GetComponent<CircleCollider2D>();
             _bloonCollider.radius = _data.range;
             _spriteRenderer = GetComponent<SpriteRenderer>();
+            _animator = GetComponent<Animator>();
         }
 
         [ContextMenu("Upgrade")]
@@ -87,6 +99,8 @@ namespace CloonsTD {
             _stats.damage += upgrade.damageBonus;
             _stats.pierce += upgrade.pierceBonus;
             _stats.range += upgrade.rangeBonus;
+
+            Assert.IsTrue(upgrade.fireRateMultiplier > 0f, $"Fire rate multiplier must be > 0. Got {upgrade.fireRateMultiplier} for upgrade {upgrade.upgradeName}");
             _stats.fireRate *= upgrade.fireRateMultiplier;
 
             if (upgrade.projectilePrefabOverride != null) {
@@ -98,6 +112,8 @@ namespace CloonsTD {
             }
 
             _bloonCollider.radius = _stats.range;
+
+            _animator.SetInteger(ANIMATOR_UPGRADE_LEVEL, (_upgradeLevel + 1));
         }
 
         private void Start() {
@@ -137,4 +153,3 @@ namespace CloonsTD {
 
     }
 };
-
