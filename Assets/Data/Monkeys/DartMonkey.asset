@@ -60,7 +60,7 @@ MonoBehaviour:
     pierceBonus: 8
     rangeBonus: 0
     fireRateMultiplier: 0.75
-    projectilePrefabOverride: {fileID: 0}
+    projectilePrefabOverride: {fileID: 7196020920100235521, guid: 4c0c899292f34a64828d1e82ad548a5a, type: 3}
     spriteOverride: {fileID: 0}
   - upgradeName: Wrecking Ball
     cost: 2500
@@ -68,5 +68,5 @@ MonoBehaviour:
     pierceBonus: 12
     rangeBonus: 0.5
     fireRateMultiplier: 1.2
-    projectilePrefabOverride: {fileID: 0}
+    projectilePrefabOverride: {fileID: 5470908027645884181, guid: 0f6d4b0620674cbb8540f2b7727dd5ab, type: 3}
     spriteOverride: {fileID: 0}

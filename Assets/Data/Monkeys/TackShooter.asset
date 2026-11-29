@@ -53,7 +53,7 @@ MonoBehaviour:
     pierceBonus: 2
     rangeBonus: 0
     fireRateMultiplier: 1.2
-    projectilePrefabOverride: {fileID: 0}
+    projectilePrefabOverride: {fileID: 6908961644903433699, guid: 649716d7ab6d42dca64ed243c3bec647, type: 3}
     spriteOverride: {fileID: 0}
   - upgradeName: Inferno Core
     cost: 1400

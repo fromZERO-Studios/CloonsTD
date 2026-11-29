@@ -37,7 +37,7 @@ MonoBehaviour:
     pierceBonus: 3
     rangeBonus: 0
     fireRateMultiplier: 1
-    projectilePrefabOverride: {fileID: 0}
+    projectilePrefabOverride: {fileID: 3323930213025581618, guid: 8e54df5c3b774060a3ccfe60fa339334, type: 3}
     spriteOverride: {fileID: 0}
   - upgradeName: Twin Spin
     cost: 300
@@ -61,7 +61,7 @@ MonoBehaviour:
     pierceBonus: 2
     rangeBonus: 0
     fireRateMultiplier: 1.6
-    projectilePrefabOverride: {fileID: 0}
+    projectilePrefabOverride: {fileID: 325160130010559153, guid: ea46f173f67f4e6ea03b38614e31c881, type: 3}
     spriteOverride: {fileID: 0}
   - upgradeName: Blazing Launcher
     cost: 3000
