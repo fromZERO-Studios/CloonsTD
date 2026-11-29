@@ -5,6 +5,7 @@ namespace CloonsTD {
     [RequireComponent(typeof(Collider2D))]
     public abstract class Projectile : PooledObject {
         private const string TARGET_TAG = "Cloon";
+        private const int PIXEL_MARGIN = 15;
 
         protected float _damage;
         protected int _maxPierceCount;
@@ -18,9 +19,12 @@ namespace CloonsTD {
         protected Rigidbody2D _rigidbody;
         protected Collider2D _collider;
 
+        private Camera _mainCamera;
+
         private void Awake() {
             _rigidbody = GetComponent<Rigidbody2D>();
             _collider = GetComponent<Collider2D>();
+            _mainCamera = Camera.main;
         }
 
         public void Init(MonkeyStats stats) {
@@ -42,11 +46,13 @@ namespace CloonsTD {
         protected virtual void Launch() { }
 
         protected virtual void FixedUpdate() {
-            if (!_destroyOnRangeExit) {
+            var screenPos = _mainCamera.WorldToScreenPoint(transform.position);
+            if (screenPos.x < -PIXEL_MARGIN || screenPos.x > Screen.width + PIXEL_MARGIN || screenPos.y < -PIXEL_MARGIN || screenPos.y > Screen.height + PIXEL_MARGIN) {
+                Release();
                 return;
             }
 
-            if ((_rigidbody.position - _originPos).sqrMagnitude > _range * _range) {
+            if (_destroyOnRangeExit && (_rigidbody.position - _originPos).sqrMagnitude > _range * _range) {
                 Release();
             }
         }
@@ -61,7 +67,8 @@ namespace CloonsTD {
                 Release();
             }
 
-            // TODO: Damage the target here
+            // Not the projectile's responsibility to apply damage to the target
+
             print($"Projectile hit {other.name} for {_damage} damage. Pierce count: {_currentPierceCount}/{_maxPierceCount}");
         }
 
