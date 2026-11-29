@@ -6,8 +6,7 @@ namespace CloonsTD {
     public class EconomyManager : MonoBehaviour {
         public static EconomyManager main;
 
-        [Header("Initial configuration")]
-        [SerializeField] private int startingCash = 100;
+        [SerializeField] private LevelData _levelData;
 
         public int CurrentCash { get; private set; }
 
@@ -20,7 +19,7 @@ namespace CloonsTD {
                 return;
             }
             main = this;
-            CurrentCash = startingCash;
+            CurrentCash = _levelData.startingCash;
         }
 
         private void Start() {
