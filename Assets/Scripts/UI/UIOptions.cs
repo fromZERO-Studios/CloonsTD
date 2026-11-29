@@ -2,11 +2,14 @@ using UnityEngine;
 using UnityEngine.Assertions;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using UnityEngine.Audio;
 
 namespace CloonsTD {
     public class UIOptions : MonoBehaviour {
         public const string SCENE_NAME = "UIOptions";
         private const string MAIN_MENU_SCENE = "MainMenu";
+
+        [SerializeField] private AudioMixer _audioMixer;
         
         [Header("UI References")]
         [SerializeField] private Slider _masterSlider;
@@ -29,7 +32,7 @@ namespace CloonsTD {
         }
 
         private void Awake() {
-            //Assert.IsNotNull(_audioMixer, "AudioMixer is not assigned in the UIOptions.");
+            Assert.IsNotNull(_audioMixer, "AudioMixer is not assigned in the UIOptions.");
             Assert.IsNotNull(_masterSlider, "MasterSlider is not assigned in the UIOptions.");
             Assert.IsNotNull(_musicSlider, "MusicSlider is not assigned in the UIOptions.");
             Assert.IsNotNull(_sfxSlider, "SfxSlider is not assigned in the UIOptions.");
@@ -49,22 +52,22 @@ namespace CloonsTD {
 
         public void SetMasterVolume(float volume) {
             GameSettings.MasterVolume = volume;
-            //GameSettings.Apply(_audioMixer);
+            GameSettings.Apply(_audioMixer);
         }
 
         public void SetMusicVolume(float volume) {
             GameSettings.MusicVolume = volume;
-            //GameSettings.Apply(_audioMixer);
+            GameSettings.Apply(_audioMixer);
         }
 
         public void SetSfxVolume(float volume) {
             GameSettings.SfxVolume = volume;
-            //GameSettings.Apply(_audioMixer);
+            GameSettings.Apply(_audioMixer);
         }
 
         public void SetFullScreen(bool isFullScreen) {
             GameSettings.FullScreen = isFullScreen;
-            //GameSettings.Apply(_audioMixer);
+            GameSettings.Apply(_audioMixer);
         }
 
         public void ExitMenu() {
