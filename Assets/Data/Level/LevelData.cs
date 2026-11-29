@@ -5,7 +5,7 @@ namespace CloonsTD {
     [Serializable]
     public class RoundSettings {
         public int cloonsToSpawn;
-        public Cloon[] spawnableCloons;
+        public CloonData[] spawnableCloons;
         public float spawnRate;
     }
 
