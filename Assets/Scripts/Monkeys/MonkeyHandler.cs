@@ -147,7 +147,7 @@ namespace CloonsTD {
         private void OnDrawGizmosSelected() {
             if (_data == null) return;
             UnityEditor.Handles.color = new Color(1f, 0f, 0f, 0.05f);
-            UnityEditor.Handles.DrawSolidDisc(transform.position, Vector3.forward, _data.range);
+            UnityEditor.Handles.DrawSolidDisc(transform.position, Vector3.forward, _stats.range);
         }
 #endif
 
