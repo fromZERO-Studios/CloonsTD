@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 3408b19c9cfe59e408a08c6629c137f3
+=======
+guid: 9e803d750b01cec47ba22ee747cfe0f6
+>>>>>>> origin/feat/ui
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}
