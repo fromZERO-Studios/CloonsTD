@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &772215029181975846
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5228234227646823455, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+      propertyPath: m_Name
+      value: WhiteHotSpikes
+      objectReference: {fileID: 0}
+    - target: {fileID: 901351949272688345, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: a8f7dc607d2048c698ff50d9942e230c, type: 3}
+    - target: {fileID: 1928275532541948458, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+      propertyPath: m_Size.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1928275532541948458, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+      propertyPath: m_Size.y
+      value: 0.966667
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+--- !u!114 &6908961644903433699 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6149354647126051013, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+  m_PrefabInstance: {fileID: 772215029181975846}
+  m_PrefabAsset: {fileID: 0}
