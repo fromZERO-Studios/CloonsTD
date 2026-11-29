@@ -239,7 +239,19 @@ MonoBehaviour:
   m_Group: {fileID: 0}
   onValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1250107293}
+        m_TargetAssemblyTypeName: CloonsTD.UIOptions, Assembly-CSharp
+        m_MethodName: SetFullScreen
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_IsOn: 1
 --- !u!1 &291451688
 GameObject:
@@ -767,7 +779,19 @@ MonoBehaviour:
   m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1250107293}
+        m_TargetAssemblyTypeName: CloonsTD.UIOptions, Assembly-CSharp
+        m_MethodName: SetSfxVolume
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &847644992
 GameObject:
   m_ObjectHideFlags: 0
@@ -1777,6 +1801,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2c73e0d5c4f5b645a5c2ea408676558, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIOptions
+  _audioMixer: {fileID: 24100000, guid: 7e72a05cfdee99248af91c58ddd7a4dc, type: 2}
   _masterSlider: {fileID: 1736465844}
   _musicSlider: {fileID: 1348037628}
   _sfxSlider: {fileID: 835847188}
@@ -1921,7 +1946,19 @@ MonoBehaviour:
   m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1250107293}
+        m_TargetAssemblyTypeName: CloonsTD.UIOptions, Assembly-CSharp
+        m_MethodName: SetMusicVolume
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1376125273
 GameObject:
   m_ObjectHideFlags: 0
@@ -2198,7 +2235,19 @@ MonoBehaviour:
   m_Value: 0
   m_OnValueChanged:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1250107293}
+        m_TargetAssemblyTypeName: CloonsTD.UIOptions, Assembly-CSharp
+        m_MethodName: SetMasterVolume
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &1785320014
 GameObject:
   m_ObjectHideFlags: 0

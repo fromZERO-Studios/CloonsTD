@@ -30,9 +30,9 @@ namespace CloonsTD {
       }
 
       public static void Apply(AudioMixer mixer) {
-          mixer.SetFloat("Master", ToDecibels(MasterVolume));
-          mixer.SetFloat("Music", ToDecibels(MusicVolume));
-          mixer.SetFloat("SFX", ToDecibels(SfxVolume));
+          mixer.SetFloat("MasterVolume", ToDecibels(MasterVolume));
+          mixer.SetFloat("MusicVolume", ToDecibels(MusicVolume));
+          mixer.SetFloat("SFXVolume", ToDecibels(SfxVolume));
           Screen.fullScreen = FullScreen;
       }
 
