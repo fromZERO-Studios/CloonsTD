@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b54af826f80c96f4dadc9ea9b2e28799, type: 3}
+  m_Name: TackShooter
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.MonkeyData
+  projectilePrefab: {fileID: 6149354647126051013, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
+  damage: 1
+  pierce: 1
+  projectileSpeed: 12
+  destroyProjectileOnRangeExit: 1
+  range: 1.8
+  fireRate: 0.7
+  projectilesPerShot: 8
+  spreadAngle: 360
+  aimsAtTarget: 0
+  upgrades:
+  - upgradeName: Extended Barrels
+    cost: 100
+    damageBonus: 0
+    pierceBonus: 0
+    rangeBonus: 0.4
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Rapid Spin
+    cost: 150
+    damageBonus: 0
+    pierceBonus: 0
+    rangeBonus: 0
+    fireRateMultiplier: 1.3
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Hardened Tacks
+    cost: 200
+    damageBonus: 0
+    pierceBonus: 1
+    rangeBonus: 0
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Searing Ring
+    cost: 600
+    damageBonus: 1
+    pierceBonus: 2
+    rangeBonus: 0
+    fireRateMultiplier: 1.2
+    projectilePrefabOverride: {fileID: 6908961644903433699, guid: 649716d7ab6d42dca64ed243c3bec647, type: 3}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Inferno Core
+    cost: 1400
+    damageBonus: 1
+    pierceBonus: 3
+    rangeBonus: 0.3
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Meltdown
+    cost: 3500
+    damageBonus: 2
+    pierceBonus: 3
+    rangeBonus: 0
+    fireRateMultiplier: 1.5
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
