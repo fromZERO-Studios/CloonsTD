@@ -21,3 +21,52 @@ MonoBehaviour:
   projectilesPerShot: 1
   spreadAngle: 0
   aimsAtTarget: 1
+  upgrades:
+  - upgradeName: Honed Tips
+    cost: 90
+    damageBonus: 0
+    pierceBonus: 1
+    rangeBonus: 0
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Hawkeye Headband
+    cost: 120
+    damageBonus: 0
+    pierceBonus: 0
+    rangeBonus: 0.5
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Quick Draw
+    cost: 200
+    damageBonus: 0
+    pierceBonus: 0
+    rangeBonus: 0
+    fireRateMultiplier: 1.25
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Jungle Veteran
+    cost: 450
+    damageBonus: 1
+    pierceBonus: 1
+    rangeBonus: 0.5
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Spike Launcher
+    cost: 800
+    damageBonus: 1
+    pierceBonus: 8
+    rangeBonus: 0
+    fireRateMultiplier: 0.75
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Wrecking Ball
+    cost: 2500
+    damageBonus: 2
+    pierceBonus: 12
+    rangeBonus: 0.5
+    fireRateMultiplier: 1.2
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}

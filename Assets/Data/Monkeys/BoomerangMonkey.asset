@@ -16,8 +16,58 @@ MonoBehaviour:
   damage: 1
   pierce: 4
   projectileSpeed: 8
+  destroyProjectileOnRangeExit: 0
   range: 3.3
   fireRate: 0.8
   projectilesPerShot: 1
   spreadAngle: 0
   aimsAtTarget: 1
+  upgrades:
+  - upgradeName: Curved Edge
+    cost: 100
+    damageBonus: 0
+    pierceBonus: 2
+    rangeBonus: 0
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: -5801985594701953711, guid: 8983da795cee62a45aedded57c977520, type: 3}
+  - upgradeName: Star Blade
+    cost: 250
+    damageBonus: 0
+    pierceBonus: 3
+    rangeBonus: 0
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Twin Spin
+    cost: 300
+    damageBonus: 0
+    pierceBonus: 0
+    rangeBonus: 0
+    fireRateMultiplier: 1.3
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Shadow Thrower
+    cost: 650
+    damageBonus: 1
+    pierceBonus: 4
+    rangeBonus: 0.4
+    fireRateMultiplier: 1
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Rang Launcher
+    cost: 1200
+    damageBonus: 0
+    pierceBonus: 2
+    rangeBonus: 0
+    fireRateMultiplier: 1.6
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
+  - upgradeName: Blazing Launcher
+    cost: 3000
+    damageBonus: 2
+    pierceBonus: 6
+    rangeBonus: 0
+    fireRateMultiplier: 1.25
+    projectilePrefabOverride: {fileID: 0}
+    spriteOverride: {fileID: 0}
