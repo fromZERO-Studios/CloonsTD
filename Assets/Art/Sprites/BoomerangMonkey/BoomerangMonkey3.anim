@@ -22,30 +22,30 @@ AnimationClip:
     curve:
     - time: 0
       value: {fileID: 6836061126957159481, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.0166666675
+    - time: 0.016666668
       value: {fileID: 878575839286433814, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.0333333351
+    - time: 0.033333335
       value: {fileID: -4732347280988581407, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.0500000007
+    - time: 0.05
       value: {fileID: 456968337080361341, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.0666666701
+    - time: 0.06666667
       value: {fileID: 897619737455166603, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.0833333358
+    - time: 0.083333336
       value: {fileID: 249666767033961972, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.100000001
+    - time: 0.1
       value: {fileID: -2241781655453896158, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.116666667
+    - time: 0.11666667
       value: {fileID: -614468275385694711, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
     - time: 0.13333334
       value: {fileID: 161843220920751337, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.150000006
+    - time: 0.15
       value: {fileID: -6297975052827072998, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.166666672
+    - time: 0.16666667
       value: {fileID: -6908562437578660509, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
-    - time: 0.183333337
+    - time: 0.18333334
       value: {fileID: -7165749425885290580, guid: 26175cdaebe1a794293417e611e57edd, type: 3}
     attribute: m_Sprite
-    path:
+    path: 
     classID: 212
     script: {fileID: 0}
     flags: 2
@@ -83,12 +83,12 @@ AnimationClip:
     m_AdditiveReferencePoseClip: {fileID: 0}
     m_AdditiveReferencePoseTime: 0
     m_StartTime: 0
-    m_StopTime: 0.200000003
+    m_StopTime: 0.2
     m_OrientationOffsetY: 0
     m_Level: 0
     m_CycleOffset: 0
     m_HasAdditiveReferencePose: 0
-    m_LoopTime: 1
+    m_LoopTime: 0
     m_LoopBlend: 0
     m_LoopBlendOrientation: 0
     m_LoopBlendPositionY: 0
