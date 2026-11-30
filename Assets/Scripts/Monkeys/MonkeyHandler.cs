@@ -29,7 +29,8 @@ namespace CloonsTD {
 
         public bool CanUpgrade => _upgradeLevel < _data.upgrades.Length;
         public MonkeyUpgrade? NextUpgrade => CanUpgrade ? _data.upgrades[_upgradeLevel] : null;
-
+        public string DisplayName => _data.name;
+        public MonkeyData Data => _data;
 
         private void LookAt2D(Transform target) {
             // print("LookAt2D: " + target.name);

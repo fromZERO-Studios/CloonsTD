@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b54af826f80c96f4dadc9ea9b2e28799, type: 3}
   m_Name: TackShooter
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.MonkeyData
+  cost: 125
   projectilePrefab: {fileID: 6149354647126051013, guid: 2bf5efeb0494a1644aee39efc93e717e, type: 3}
   damage: 1
   pierce: 1

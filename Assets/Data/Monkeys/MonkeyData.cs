@@ -3,6 +3,8 @@ using UnityEngine;
 namespace CloonsTD {
     [CreateAssetMenu(fileName = "MonkeyData", menuName = "Scriptable Objects/MonkeyData")]
     public class MonkeyData : ScriptableObject {
+        [Min(0)] public int cost;
+
         public Projectile projectilePrefab;
         public int damage;
         public int pierce;

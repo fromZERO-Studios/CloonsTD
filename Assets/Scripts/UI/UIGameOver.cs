@@ -25,12 +25,14 @@ namespace CloonsTD{
 
         private void Start() {
             var level = _saveData.currentData.level;
-            var round = _saveData.currentData.round;
+            var roundsCompleted = _saveData.currentData.round;
             var isVictory = _saveData.currentData.isVictory;
+            // a win shows the last round cleared, a loss shows the round you died on
+            var roundNumber = isVictory ? roundsCompleted : roundsCompleted + 1;
             
             
 
-            _roundCounter.text = $"Level: {level}, Round: {round}";
+            _roundCounter.text = $"Level: {level}, Round: {roundNumber}";
             
             _nextLevelButton.SetActive(isVictory);
             _retryButton.SetActive(!isVictory);
@@ -48,7 +50,7 @@ namespace CloonsTD{
                 return;
             }
 
-            _saveData.currentData.round = 1;
+            _saveData.currentData.round = 0;
             _saveData.currentData.isVictory = false;
             _saveData.OnLevelStart?.Invoke(nextLevel);
 
@@ -58,7 +60,7 @@ namespace CloonsTD{
         public void RetryLevel() {
             var currentLevel = _saveData.currentData.level;
             
-            _saveData.currentData.round = 1;
+            _saveData.currentData.round = 0;
             _saveData.OnLevelStart?.Invoke(currentLevel);
             SceneManager.LoadScene($"Level{currentLevel}");
         }

@@ -7,22 +7,10 @@ namespace CloonsTD {
         public static CloonManager main;
         public Transform[] checkpoints;
 
-        [Header("Prueba rápida")]
-        public CloonData testCloonData;
         [SerializeField] private SFXPlayer sfxPlayer;
 
         private void Awake() {
             main = this;
-        }
-
-        private void Start() {
-            if (testCloonData != null) {
-                SpawnCloon(testCloonData);
-            }
-        }
-
-        private void Update() {
-            
         }
 
         public void SpawnCloon(CloonData cloonData) {

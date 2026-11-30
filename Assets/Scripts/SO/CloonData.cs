@@ -7,7 +7,6 @@ namespace CloonsTD {
         [Header("Identity and visual")]
         public string cloonName;
         public Cloon prefab;
-        public Vector3 scale = Vector3.one;
 
         [Header("Basic statistics")]
         [Min(1)] public int maxHealth = 1;

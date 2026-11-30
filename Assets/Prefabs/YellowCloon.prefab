@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 7574029578144598068}
   - component: {fileID: -2235847123960525434}
   - component: {fileID: 6942812736469612818}
-  - component: {fileID: -788656383570937303}
+  - component: {fileID: 5360926273349542466}
   m_Layer: 0
   m_Name: YellowCloon
   m_TagString: Cloon
@@ -133,7 +133,7 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 4
---- !u!58 &-788656383570937303
+--- !u!58 &5360926273349542466
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
