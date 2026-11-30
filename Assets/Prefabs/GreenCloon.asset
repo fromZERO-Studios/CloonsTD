@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.CloonData
   cloonName: GreenCloon
   prefab: {fileID: 7574029578144598068, guid: d6932d8e34b7711488d7cdffd3503e98, type: 3}
-  scale: {x: 2, y: 2, z: 1}
+  scale: {x: 1, y: 1, z: 1}
   maxHealth: 3
   speed: 2
   cashReward: 30

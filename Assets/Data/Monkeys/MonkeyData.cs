@@ -6,7 +6,7 @@ namespace CloonsTD {
         [Min(0)] public int cost;
 
         public Projectile projectilePrefab;
-        public float damage;
+        public int damage;
         public int pierce;
 
         public float projectileSpeed;

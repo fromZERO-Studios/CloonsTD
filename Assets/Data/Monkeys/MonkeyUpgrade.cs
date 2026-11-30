@@ -6,7 +6,7 @@ namespace CloonsTD {
     public struct MonkeyUpgrade {
         public string upgradeName;
         public int cost;
-        public float damageBonus;
+        public int damageBonus;
         public int pierceBonus;
         public float rangeBonus;
         public float fireRateMultiplier;

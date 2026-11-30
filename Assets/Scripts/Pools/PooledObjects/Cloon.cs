@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.VFX;
 
 namespace CloonsTD {
 
@@ -8,6 +9,7 @@ namespace CloonsTD {
         float distanceTraveled;
         float movespeed;
         bool isDead;
+        private SFXPlayer sfx;
 
         private Transform checkpoint;
         private int index = 0;
@@ -22,11 +24,11 @@ namespace CloonsTD {
             rb = GetComponent<Rigidbody2D>();
         }
 
-        // handle active count 
+        // handle active count
         private void OnEnable() => ActiveCount++;
         private void OnDisable() => ActiveCount--;
 
-        public void Initialize(CloonData cloonData, float startDistance = 0f, int startCheckpointIndex = 0) {
+        public void Initialize(CloonData cloonData, SFXPlayer sfxPlayer, float startDistance = 0f, int startCheckpointIndex = 0) {
             data = cloonData;
             currentHealth = data.maxHealth;
             movespeed = data.speed;
@@ -42,6 +44,7 @@ namespace CloonsTD {
                     if (rb != null) rb.position = checkpoint.position;
                 }
             }
+            sfx = sfxPlayer;
         }
 
         void FixedUpdate() {
@@ -88,6 +91,7 @@ namespace CloonsTD {
         }
 
         void Pop(int spilloverDamage) {
+            sfx.PlayPop();
             isDead = true;
 
             EconomyManager.AddCash(data.cashReward);
@@ -98,7 +102,7 @@ namespace CloonsTD {
                     for (int c = 0; c < entry.count; c++) {
                         float distance = distanceTraveled;
                         var child = PoolManager.Spawn(entry.cloonData.prefab, transform.position, transform.rotation);
-                        child.Initialize(entry.cloonData, distance, index);
+                        child.Initialize(entry.cloonData, sfx, distance, index);
 
                         if (spilloverDamage > 0)
                             child.TakeDamage(spilloverDamage);
