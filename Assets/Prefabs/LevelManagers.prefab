@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2260070814191568796}
   - component: {fileID: 3560097809696985155}
   - component: {fileID: 8401707183259567107}
+  - component: {fileID: 501948233035004358}
   m_Layer: 0
   m_Name: LevelManagers
   m_TagString: Untagged
@@ -60,3 +61,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.EconomyManager
   _levelData: {fileID: 0}
+--- !u!114 &501948233035004358
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8697230649620379401}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21e6197db09e4e95be40e170901b316b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.MonkeyPlacer
+  _noPlacementLayers:
+    serializedVersion: 2
+    m_Bits: 64
+  _rangeSprite: {fileID: -2413806693520163455, guid: 9c0eb154e2dfb86479c9cf5ea10c5df3, type: 3}
+  _towerRadius: 0.4
+  _selectRadius: 0.5
