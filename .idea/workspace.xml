@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="19926157-e57e-4c8e-8a54-b8fdf3d9a540" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/CloonManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/CloonManager.cs" afterDir="false" />
-    </list>
+    <list default="true" id="19926157-e57e-4c8e-8a54-b8fdf3d9a540" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -57,7 +54,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795988703570</updated>
       <workItem from="1795988705222" duration="1492000" />
-      <workItem from="1795990465946" duration="1445000" />
+      <workItem from="1795990465946" duration="2046000" />
     </task>
     <servers />
   </component>
