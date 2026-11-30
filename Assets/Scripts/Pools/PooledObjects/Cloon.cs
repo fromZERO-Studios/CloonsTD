@@ -14,11 +14,17 @@ namespace CloonsTD {
         public CloonData Data => data;
         public float DistanceTraveled => distanceTraveled;
 
+        public static int ActiveCount { get; private set; }
+
         private Rigidbody2D rb;
 
         void Awake() {
             rb = GetComponent<Rigidbody2D>();
         }
+
+        // handle active count 
+        private void OnEnable() => ActiveCount++;
+        private void OnDisable() => ActiveCount--;
 
         public void Initialize(CloonData cloonData, float startDistance = 0f, int startCheckpointIndex = 0) {
             data = cloonData;
@@ -27,8 +33,6 @@ namespace CloonsTD {
             gameObject.name = data.cloonName;
             distanceTraveled = startDistance;
             isDead = false;
-
-            transform.localScale = data.scale;
 
             if (CloonManager.main != null && CloonManager.main.checkpoints.Length > 0) {
                 index = Mathf.Clamp(startCheckpointIndex, 0, CloonManager.main.checkpoints.Length - 1);
@@ -42,21 +46,20 @@ namespace CloonsTD {
 
         void FixedUpdate() {
             if (isDead || checkpoint == null) return;
-            
+
             float step = movespeed * Time.fixedDeltaTime;
             Vector2 currentPos = rb.position;
             Vector2 targetPos = checkpoint.position;
-            
+
             Vector2 nextPos = Vector2.MoveTowards(currentPos, targetPos, step);
             rb.MovePosition(nextPos);
             distanceTraveled += Vector2.Distance(currentPos, nextPos);
 
-            
             if (Vector2.Distance(nextPos, targetPos) <= 0.01f) {
                 index++;
 
                 if (index >= CloonManager.main.checkpoints.Length) {
-                    
+                    GameManager.main.TakeDamage(data.maxHealth);
                     Release();
                     return;
                 }
