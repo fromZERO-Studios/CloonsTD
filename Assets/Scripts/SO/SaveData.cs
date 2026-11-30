@@ -23,7 +23,7 @@ public class SaveData : ScriptableObject
 
     public void ResetData() {
         currentData = new GameSaveStruct {
-            round = 1,
+            round = 0,
             level = 1,
             isVictory = false
         };

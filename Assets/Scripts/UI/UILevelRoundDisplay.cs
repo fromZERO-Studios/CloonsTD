@@ -34,8 +34,8 @@ namespace CloonsTD {
          _levelText.text = $"Level: {level}";
      }
 
-     private void UpdateRound(int round) {
-         _roundText.text = $"Round: {round}/{RoundsPerLevel}";
+     private void UpdateRound(int roundIndex) {
+         _roundText.text = $"Round: {roundIndex + 1}/{RoundsPerLevel}";
      }
 
      private void Refresh() {

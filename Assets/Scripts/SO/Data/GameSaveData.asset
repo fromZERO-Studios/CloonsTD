@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: GameSaveData
   m_EditorClassIdentifier: Assembly-CSharp::SaveData
   currentData:
-    round: 1
+    round: 0
     level: 1
     isVictory: 0
