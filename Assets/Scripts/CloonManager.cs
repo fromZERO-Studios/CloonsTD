@@ -6,21 +6,16 @@ namespace CloonsTD {
         public static CloonManager main;
         public Transform[] checkpoints;
 
-        [Header("Prueba rápida")]
-        public CloonData testCloonData; 
+        public CloonData cloonData;
 
         private void Awake() {
             main = this;
         }
 
         private void Start() {
-            if (testCloonData != null) {
-                SpawnCloon(testCloonData);
+            if (cloonData != null) {
+                SpawnCloon(cloonData);
             }
-        }
-
-        private void Update() {
-            
         }
 
         public void SpawnCloon(CloonData cloonData) {
