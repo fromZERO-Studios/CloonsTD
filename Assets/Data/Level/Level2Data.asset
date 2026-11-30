@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3012daaeec3cba49951edc1ef27b351, type: 3}
   m_Name: Level2Data
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.LevelData
-  startingHP: 100
+  startingHP: 30
   startingCash: 400
   rounds:
   - cloonsToSpawn: 20

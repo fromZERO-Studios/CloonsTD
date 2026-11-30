@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3012daaeec3cba49951edc1ef27b351, type: 3}
   m_Name: Level1Data
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.LevelData
-  startingHP: 100
+  startingHP: 40
   startingCash: 250
   rounds:
   - cloonsToSpawn: 12
@@ -22,10 +22,11 @@ MonoBehaviour:
   - cloonsToSpawn: 18
     spawnableCloons:
     - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
+    - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
+    - {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
     spawnRate: 0.8
   - cloonsToSpawn: 16
     spawnableCloons:
-    - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
     - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
     - {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
     spawnRate: 0.8
@@ -33,11 +34,10 @@ MonoBehaviour:
     spawnableCloons:
     - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
     - {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
+    - {fileID: 11400000, guid: 8fa96fb4993e1194691cc385531ecfb0, type: 2}
     spawnRate: 0.7
   - cloonsToSpawn: 18
     spawnableCloons:
-    - {fileID: 11400000, guid: b6e9c8884ce722d438e92a3bffcfa106, type: 2}
-    - {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
     - {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
     - {fileID: 11400000, guid: 8fa96fb4993e1194691cc385531ecfb0, type: 2}
     spawnRate: 0.7

@@ -17,7 +17,7 @@ MonoBehaviour:
   scale: {x: 1, y: 1, z: 1}
   maxHealth: 3
   speed: 2
-  cashReward: 30
+  cashReward: 2
   childrenOnPop:
   - cloonData: {fileID: 11400000, guid: 352eada73f22958479a6f75d17a6f498, type: 2}
     count: 1
