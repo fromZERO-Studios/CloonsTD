@@ -1859,7 +1859,7 @@ GameObject:
   - component: {fileID: 6111205794518052396}
   - component: {fileID: 2983988434934063551}
   - component: {fileID: 6347075161002114523}
-  - component: {fileID: 5353750582127568994}
+  - component: {fileID: 1467788451610186775}
   m_Layer: 5
   m_Name: HUDController
   m_TagString: Untagged
@@ -1930,7 +1930,7 @@ MonoBehaviour:
   _saveData: {fileID: 11400000, guid: 3a6c2d290400cae4f8a4e06db447007e, type: 2}
   _levelText: {fileID: 7291511749550057934}
   _roundText: {fileID: 7863355716593776938}
---- !u!114 &5353750582127568994
+--- !u!114 &1467788451610186775
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1942,7 +1942,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d191b9a6cda829a489ca5259a13d7baf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIGoButton
-  _goButton: {fileID: 0}
+  _goButton: {fileID: 5675777257088680320}
 --- !u!1 &7373091072634081767
 GameObject:
   m_ObjectHideFlags: 0
