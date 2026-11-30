@@ -1,4 +1,3 @@
-using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.Assertions;
@@ -11,7 +10,7 @@ namespace CloonsTD {
         [SerializeField] private Button _upgradeButton;
         [SerializeField] private TextMeshProUGUI _upgradeButtonText;
 
-        public event Action OnUpgradeClicked;
+        private MonkeyHandler _selectedMonkey;
 
         private void Awake() {
             Assert.IsNotNull(_panel, "_panel is not assigned in the UIUpgradePanel");
@@ -30,23 +29,39 @@ namespace CloonsTD {
             _upgradeButton.onClick.RemoveListener(HandleUpgradeClicked);
         }
 
-        public void Show(string towerName, int upgradeCost) {
-            _towerNameText.text = towerName;
-            _upgradeButtonText.text = $"Upgrade ($ {upgradeCost})";
+        public void Show(MonkeyHandler monkey) {
+            _selectedMonkey = monkey;
+            Refresh();
             _panel.SetActive(true);
         }
 
         public void Hide() {
+            _selectedMonkey = null;
             _panel.SetActive(false);
         }
 
+        private void Refresh() {
+            _towerNameText.text = _selectedMonkey.DisplayName;
+
+            var nextUpgrade = _selectedMonkey.NextUpgrade;
+            _upgradeButton.interactable = nextUpgrade.HasValue;
+            _upgradeButtonText.text = nextUpgrade.HasValue ? $"Upgrade ($ {nextUpgrade.Value.cost})" : "Max level";
+        }
+
         private void HandleUpgradeClicked() {
-            OnUpgradeClicked?.Invoke();
+            if (_selectedMonkey == null) return;
+
+            var nextUpgrade = _selectedMonkey.NextUpgrade;
+            if (!nextUpgrade.HasValue || !EconomyManager.SpendCash(nextUpgrade.Value.cost)) return;
+
+            _selectedMonkey.Upgrade();
+            Refresh();
         }
 
         [ContextMenu("Test Show")]
         private void TestShow() {
-            Show("Lanzadardos", 150);
+            var anyMonkey = FindAnyObjectByType<MonkeyHandler>();
+            if (anyMonkey != null) Show(anyMonkey);
         }
 
         [ContextMenu("Test Hide")]
