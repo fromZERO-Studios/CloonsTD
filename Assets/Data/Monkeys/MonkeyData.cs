@@ -4,7 +4,7 @@ namespace CloonsTD {
     [CreateAssetMenu(fileName = "MonkeyData", menuName = "Scriptable Objects/MonkeyData")]
     public class MonkeyData : ScriptableObject {
         public Projectile projectilePrefab;
-        public float damage;
+        public int damage;
         public int pierce;
 
         public float projectileSpeed;

@@ -7,7 +7,7 @@ namespace CloonsTD {
         private const string TARGET_TAG = "Cloon";
         private const int PIXEL_MARGIN = 15;
 
-        protected float _damage;
+        protected int _damage;
         protected int _maxPierceCount;
         protected int _currentPierceCount;
         protected float _speed;
@@ -59,17 +59,17 @@ namespace CloonsTD {
 
         private void OnTriggerEnter2D(Collider2D other) {
             if (!other.CompareTag(TARGET_TAG)) return;
-
             if (_currentPierceCount >= _maxPierceCount) return;
+            if (!other.TryGetComponent(out Cloon cloon)) return;
+
+            cloon.TakeDamage(_damage);
 
             _currentPierceCount++;
             if (_currentPierceCount >= _maxPierceCount) {
                 Release();
             }
 
-            // Not the projectile's responsibility to apply damage to the target
-
-            print($"Projectile hit {other.name} for {_damage} damage. Pierce count: {_currentPierceCount}/{_maxPierceCount}");
+            // print($"Projectile hit {other.name} for {_damage} damage. Pierce count: {_currentPierceCount}/{_maxPierceCount}");
         }
 
     }

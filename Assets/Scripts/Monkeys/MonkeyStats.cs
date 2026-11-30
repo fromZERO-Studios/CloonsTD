@@ -8,7 +8,7 @@ namespace CloonsTD {
         public float projectileSpeed;
         public bool destroyProjectileOnRangeExit;
 
-        public float damage;
+        public int damage;
         public int pierce;
         public float range;
         public float fireRate;
