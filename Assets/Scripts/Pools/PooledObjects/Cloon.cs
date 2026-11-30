@@ -34,8 +34,6 @@ namespace CloonsTD {
             distanceTraveled = startDistance;
             isDead = false;
 
-            transform.localScale = data.scale;
-
             if (CloonManager.main != null && CloonManager.main.checkpoints.Length > 0) {
                 index = Mathf.Clamp(startCheckpointIndex, 0, CloonManager.main.checkpoints.Length - 1);
                 checkpoint = CloonManager.main.checkpoints[index];
