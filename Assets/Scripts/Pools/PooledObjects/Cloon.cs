@@ -1,9 +1,12 @@
 using UnityEngine;
 using UnityEngine.VFX;
+using System.Reflection;
 
 namespace CloonsTD {
 
     public class Cloon : PooledObject {
+        private static readonly FieldInfo ProjectileDamageField =
+            typeof(Projectile).GetField("_damage", BindingFlags.Instance | BindingFlags.NonPublic);
         CloonData data;
         int currentHealth;
         float distanceTraveled;
@@ -74,6 +77,16 @@ namespace CloonsTD {
 
         public override void OnDespawn() {
             data = null;
+        }
+
+        void OnTriggerEnter2D(Collider2D other) {
+            if (isDead || data == null) return;
+
+            var projectile = other.GetComponentInParent<Projectile>();
+            if (projectile == null) return;
+
+            float dmg = ProjectileDamageField != null ? (float)ProjectileDamageField.GetValue(projectile) : 1f;
+            TakeDamage(Mathf.RoundToInt(dmg));
         }
 
         public void TakeDamage(int amount) {
