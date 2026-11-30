@@ -314,8 +314,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 1, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 300, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0.9205}
+  m_SizeDelta: {x: 300, y: 1.8409}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!222 &8947792999077563382
 CanvasRenderer:
@@ -338,7 +338,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 0, b: 0, a: 1}
+  m_Color: {r: 0.7264151, g: 0.22385226, b: 0.051397286, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1244,8 +1244,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 0}
-  m_AnchoredPosition: {x: -150, y: 0}
-  m_SizeDelta: {x: -300, y: 90}
+  m_AnchoredPosition: {x: -149.10083, y: 0}
+  m_SizeDelta: {x: -298.2015, y: 90}
   m_Pivot: {x: 0.5, y: 0}
 --- !u!222 &7143134404811182078
 CanvasRenderer:
@@ -1268,7 +1268,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0.7471181, b: 1, a: 1}
+  m_Color: {r: 0.7254902, g: 0.22352941, b: 0.050980393, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1830,7 +1830,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.98039216, g: 0.97349936, b: 0, a: 1}
+  m_Color: {r: 0.989773, g: 1, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -1930,6 +1930,19 @@ MonoBehaviour:
   _saveData: {fileID: 11400000, guid: 3a6c2d290400cae4f8a4e06db447007e, type: 2}
   _levelText: {fileID: 7291511749550057934}
   _roundText: {fileID: 7863355716593776938}
+--- !u!114 &5564507547562027105
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674271841010044848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba0a411ab6f53c146be345f89dc82020, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIHealthDisplay
+  _healthText: {fileID: 2351413165109237589}
 --- !u!1 &7373091072634081767
 GameObject:
   m_ObjectHideFlags: 0
@@ -2051,19 +2064,6 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &5564507547562027105
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6674271841010044848}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: ba0a411ab6f53c146be345f89dc82020, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIHealthDisplay
-  _healthText: {fileID: 2351413165109237589}
 --- !u!1 &7792485571498840976
 GameObject:
   m_ObjectHideFlags: 0
