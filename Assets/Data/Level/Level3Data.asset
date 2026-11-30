@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a3012daaeec3cba49951edc1ef27b351, type: 3}
+  m_Name: Level3Data
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.LevelData
+  startingHP: 100
+  startingCash: 600
+  rounds:
+  - cloonsToSpawn: 25
+    spawnableCloons:
+    - {fileID: 11400000, guid: 8fa96fb4993e1194691cc385531ecfb0, type: 2}
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    spawnRate: 0.55
+  - cloonsToSpawn: 28
+    spawnableCloons:
+    - {fileID: 11400000, guid: 8fa96fb4993e1194691cc385531ecfb0, type: 2}
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    spawnRate: 0.5
+  - cloonsToSpawn: 30
+    spawnableCloons:
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    spawnRate: 0.5
+  - cloonsToSpawn: 32
+    spawnableCloons:
+    - {fileID: 11400000, guid: 8fa96fb4993e1194691cc385531ecfb0, type: 2}
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    spawnRate: 0.45
+  - cloonsToSpawn: 40
+    spawnableCloons:
+    - {fileID: 11400000, guid: 3bd23c24c4b5cd949a7990e99351197c, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    - {fileID: 11400000, guid: 06d0f0c919e802c4d9dcc78651dcd6d9, type: 2}
+    spawnRate: 0.4
