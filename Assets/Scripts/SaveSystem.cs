@@ -49,8 +49,9 @@ namespace CloonsTD {
             SaveGame();
         }
 
-        private void HandleRoundFinished(int newRound) {
-            _saveData.UpdateRound(newRound);
+        private void HandleRoundFinished(int finishedRoundIndex) {
+            var roundsCompleted = finishedRoundIndex + 1;
+            _saveData.UpdateRound(roundsCompleted);
             SaveGame();
         }
 

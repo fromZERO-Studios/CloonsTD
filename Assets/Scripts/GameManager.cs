@@ -81,13 +81,15 @@ namespace CloonsTD {
             yield return new WaitUntil(() => Cloon.ActiveCount == 0); // wait until all cloons are gone, either by getting popper or reaching the end of the path
 
             _nextRoundIndex++;
+            _saveData.currentData.round = _nextRoundIndex;
             IsRoundRunning = false;
-            _saveData.OnRoundFinished.Invoke(roundIndex);
 
-            if (_nextRoundIndex >= _levelData.rounds.Length) {
-                _saveData.currentData.isVictory = true;
-                SceneManager.LoadScene(GAME_OVER_SCENE);
-            }
+            var isLevelComplete = _nextRoundIndex >= _levelData.rounds.Length;
+            if (isLevelComplete) _saveData.currentData.isVictory = true;
+
+            _saveData.OnRoundFinished.Invoke(roundIndex); // saves the game
+
+            if (isLevelComplete) SceneManager.LoadScene(GAME_OVER_SCENE);
         }
 
         internal void TakeDamage(int amount) {
@@ -104,8 +106,9 @@ namespace CloonsTD {
         private void Lose() {
             _isGameOver = true;
             StopAllCoroutines(); // stop spawning
+            IsRoundRunning = false;
             _saveData.currentData.isVictory = false;
-            _saveData.currentData.round = _nextRoundIndex; // the round you died on
+            if (SaveSystem.Instance != null) SaveSystem.Instance.SaveGame(); // null when a level is played directly from the editor
             SceneManager.LoadScene(GAME_OVER_SCENE);
         }
     }
