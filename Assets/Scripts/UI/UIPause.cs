@@ -26,7 +26,6 @@ namespace CloonsTD {
         }
 
         private void OnPause(InputAction.CallbackContext context) {
-            print("aaaa");
             if (_isPaused) {
                 UIOptions.Close();
             } else {

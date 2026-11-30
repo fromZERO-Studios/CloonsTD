@@ -6,12 +6,16 @@ namespace CloonsTD {
     public class UIMainMenu : MonoBehaviour {
         [SerializeField] private AudioMixer _audioMixer;
         [SerializeField] private SaveData _saveData;
-        
+
+        private void Start() {
+            GameSettings.Apply(_audioMixer);
+        }
+
         public void PlayGame() {
             _saveData.ResetData();
-            
+
             _saveData.OnLevelStart?.Invoke(1);
-            
+
             SceneManager.LoadScene("Level1");
         }
 
@@ -41,7 +45,7 @@ namespace CloonsTD {
             Debug.Log("Exit Game");
             Application.Quit();
         }
-        
+
         // TODO: AudioMixer
-    }   
+    }
 }
