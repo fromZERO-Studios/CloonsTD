@@ -1861,6 +1861,7 @@ GameObject:
   - component: {fileID: 6347075161002114523}
   - component: {fileID: 5564507547562027105}
   - component: {fileID: 1467788451610186775}
+  - component: {fileID: 5853260895895114823}
   m_Layer: 5
   m_Name: HUDController
   m_TagString: Untagged
@@ -2493,3 +2494,25 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &5853260895895114823
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674271841010044848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 533ce1427f8349c488495bb6b9f98215, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UITowerSelector
+  _towers:
+  - button: {fileID: 129427170557877073}
+    label: {fileID: 1655311841187576379}
+    monkeyPrefab: {fileID: 1719446059587370669, guid: 1a64100b5464bb840bc4e9b3dd8b797b, type: 3}
+  - button: {fileID: 1386580944178725921}
+    label: {fileID: 8108015948687577500}
+    monkeyPrefab: {fileID: 4751110071043711544, guid: 64908ad92b22b354996e5c094f96a414, type: 3}
+  - button: {fileID: 2413187963097219802}
+    label: {fileID: 8291459792314809292}
+    monkeyPrefab: {fileID: 7040526491920120793, guid: 00c5ffa1e581371409d044db84b172be, type: 3}
