@@ -2,8 +2,7 @@ using System;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "SaveData", menuName = "Scriptable Objects/SaveData")]
-public class SaveData : ScriptableObject
-{
+public class SaveData : ScriptableObject {
     [Serializable]
     public struct GameSaveStruct {
         public int round;
@@ -12,7 +11,7 @@ public class SaveData : ScriptableObject
     }
 
     public GameSaveStruct currentData;
-    
+
     public Action<int> OnLevelStart = delegate { };
     public Action<int> OnRoundStarted = delegate { };
     public Action<int> OnRoundFinished = delegate { };
@@ -28,14 +27,14 @@ public class SaveData : ScriptableObject
             isVictory = false
         };
     }
-    
+
     public void UpdateLevel(int newLevel) {
         if (currentData.level >= newLevel) return;
         currentData.level = newLevel;
     }
 
     public void UpdateRound(int newRound) {
-        if(currentData.round >= newRound) return;
+        if (currentData.round >= newRound) return;
         currentData.round = newRound;
     }
 }

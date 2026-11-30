@@ -1860,6 +1860,7 @@ GameObject:
   - component: {fileID: 2983988434934063551}
   - component: {fileID: 6347075161002114523}
   - component: {fileID: 5564507547562027105}
+  - component: {fileID: 1467788451610186775}
   m_Layer: 5
   m_Name: HUDController
   m_TagString: Untagged
@@ -1943,6 +1944,19 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIHealthDisplay
   _healthText: {fileID: 2351413165109237589}
+--- !u!114 &1467788451610186775
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6674271841010044848}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d191b9a6cda829a489ca5259a13d7baf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CloonsTD.UIGoButton
+  _goButton: {fileID: 5675777257088680320}
 --- !u!1 &7373091072634081767
 GameObject:
   m_ObjectHideFlags: 0

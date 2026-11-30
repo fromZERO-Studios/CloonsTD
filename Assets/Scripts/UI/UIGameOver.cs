@@ -25,8 +25,10 @@ namespace CloonsTD{
 
         private void Start() {
             var level = _saveData.currentData.level;
-            var roundNumber = _saveData.currentData.round + 1;
+            var roundsCompleted = _saveData.currentData.round;
             var isVictory = _saveData.currentData.isVictory;
+            // a win shows the last round cleared, a loss shows the round you died on
+            var roundNumber = isVictory ? roundsCompleted : roundsCompleted + 1;
             
             
 

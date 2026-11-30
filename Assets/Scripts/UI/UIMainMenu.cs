@@ -27,7 +27,9 @@ namespace CloonsTD {
                 Debug.Log("No save found.");
                 return;
             }
-            
+
+            _saveData.currentData.round = 0; // continuing restarts the saved level from its first round
+
             SceneManager.LoadScene($"Level{_saveData.currentData.level}");
         }
 

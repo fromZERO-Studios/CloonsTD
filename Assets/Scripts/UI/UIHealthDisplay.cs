@@ -22,8 +22,8 @@ namespace CloonsTD {
             GameManager.OnHPChanged -= UpdateText;
         }
 
-        private void UpdateText(float hp) {
-            _healthText.text = $"♥ {Mathf.CeilToInt(hp)}";
+        private void UpdateText(int hp) {
+            _healthText.text = $"♥ {hp}";
         }
     }
 }

@@ -34,8 +34,6 @@ namespace CloonsTD {
             distanceTraveled = startDistance;
             isDead = false;
 
-            transform.localScale = data.scale;
-
             if (CloonManager.main != null && CloonManager.main.checkpoints.Length > 0) {
                 index = Mathf.Clamp(startCheckpointIndex, 0, CloonManager.main.checkpoints.Length - 1);
                 checkpoint = CloonManager.main.checkpoints[index];
@@ -57,12 +55,11 @@ namespace CloonsTD {
             rb.MovePosition(nextPos);
             distanceTraveled += Vector2.Distance(currentPos, nextPos);
 
-
             if (Vector2.Distance(nextPos, targetPos) <= 0.01f) {
                 index++;
 
                 if (index >= CloonManager.main.checkpoints.Length) {
-
+                    GameManager.main.TakeDamage(data.maxHealth);
                     Release();
                     return;
                 }

@@ -1,20 +1,23 @@
 using System;
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 namespace CloonsTD {
     public class GameManager : MonoBehaviour {
         // scene-scoped singleton
         public static GameManager main;
 
-        public static event Action<float> OnHPChanged = delegate { };
+        private const string GAME_OVER_SCENE = "UIGameOver";
+
+        public static event Action<int> OnHPChanged = delegate { };
         public static event Action<bool> OnRoundRunningChanged = delegate { };
 
         [SerializeField] private SaveData _saveData;
         [SerializeField] private LevelData _levelData;
 
-        private float _hp;
-        public float HP {
+        private int _hp;
+        public int HP {
             get { return _hp; }
             private set {
                 _hp = Mathf.Clamp(value, 0, _levelData.startingHP);
@@ -32,6 +35,8 @@ namespace CloonsTD {
             }
         }
         private int _nextRoundIndex;
+
+        private bool _isGameOver;
 
         private void Awake() {
             if (main != null && main != this) {
@@ -60,9 +65,9 @@ namespace CloonsTD {
         }
 
         private IEnumerator RunRound(RoundSettings round) {
-            var currentRoundNumber = _nextRoundIndex + 1;
+            var roundIndex = _nextRoundIndex;
             IsRoundRunning = true;
-            _saveData.OnRoundStarted.Invoke(currentRoundNumber); // round data is 1-indexed
+            _saveData.OnRoundStarted.Invoke(roundIndex);
 
 
 
@@ -76,8 +81,35 @@ namespace CloonsTD {
             yield return new WaitUntil(() => Cloon.ActiveCount == 0); // wait until all cloons are gone, either by getting popper or reaching the end of the path
 
             _nextRoundIndex++;
+            _saveData.currentData.round = _nextRoundIndex;
             IsRoundRunning = false;
-            _saveData.OnRoundFinished.Invoke(_nextRoundIndex); // round data is 1-indexed
+
+            var isLevelComplete = _nextRoundIndex >= _levelData.rounds.Length;
+            if (isLevelComplete) _saveData.currentData.isVictory = true;
+
+            _saveData.OnRoundFinished.Invoke(roundIndex); // saves the game
+
+            if (isLevelComplete) SceneManager.LoadScene(GAME_OVER_SCENE);
+        }
+
+        internal void TakeDamage(int amount) {
+            if (_isGameOver) return;
+
+            HP -= amount;
+
+            if (HP <= 0) {
+                _isGameOver = true;
+                Lose();
+            }
+        }
+
+        private void Lose() {
+            _isGameOver = true;
+            StopAllCoroutines(); // stop spawning
+            IsRoundRunning = false;
+            _saveData.currentData.isVictory = false;
+            if (SaveSystem.Instance != null) SaveSystem.Instance.SaveGame(); // null when a level is played directly from the editor
+            SceneManager.LoadScene(GAME_OVER_SCENE);
         }
     }
 }
